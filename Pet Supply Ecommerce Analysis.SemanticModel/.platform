@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Pet Supply Ecommerce Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "66578312-22e3-4e7a-a161-0cebbf5f376c"
+  }
+}
